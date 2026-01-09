@@ -1,0 +1,53 @@
+/* APP BACKGROUND */
+body {
+  margin: 0;
+  background: #ffeedd;  /* Your custom background */
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+#booth-ui {
+  position: relative;
+  background: #ffeedd; /* custom UI color */
+  padding: 1rem;
+}
+
+#booth-ui h1 {
+  font-family: 'Courier New', monospace;
+  color: #b44d1f;
+}
+
+#booth-ui p {
+  font-family: 'Courier New', monospace;
+  color: #333;
+  margin-top: -0.5rem;
+}
+
+video {
+  width: 280px;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+#upload-photo {
+  margin: 0.5rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+button, select {
+  padding: 0.5rem;
+  font-size: 0.9rem;
+}
+
+canvas {
+  background: white;
+  margin-top: 1rem;
+  border: 5px solid #b44d1f; /* optional border to mimic photo booth */
+}

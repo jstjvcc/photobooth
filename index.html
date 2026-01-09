@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Custom Photobooth</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- CUSTOM BACKGROUND AND TEXT -->
+  <div id="booth-ui">
+    <h1>My Vintage Photobooth</h1>
+    <p>Get your strip in style!</p>
+  </div>
+
+  <!-- VIDEO / UPLOAD -->
+  <video id="video" autoplay playsinline></video>
+  <input type="file" id="upload-photo" accept="image/*">
+
+  <!-- CONTROLS -->
+  <div class="controls">
+    <select id="size">
+      <option value="strip">2×6 Strip</option>
+      <option value="card">4×6 Card</option>
+    </select>
+
+    <select id="frame">
+      <option value="a">Frame A</option>
+      <option value="b">Frame B</option>
+    </select>
+
+    <select id="filter">
+      <option value="none">None</option>
+      <option value="colour">Colour</option>
+      <option value="bw">B&W</option>
+      <option value="sepia1">Sepia 01</option>
+      <option value="sepia2">Sepia 02</option>
+    </select>
+
+    <button id="start">Start</button>
+    <button id="download">Download</button>
+    <button id="print">Print</button>
+  </div>
+
+  <canvas id="canvas"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
